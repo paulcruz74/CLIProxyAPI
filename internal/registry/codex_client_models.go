@@ -85,6 +85,11 @@ func CodexClientModelThinkingLevels(slug string) []string {
 }
 
 func loadCodexClientModelsFromBytes(data []byte, source string) (bool, error) {
+	// Fork models are added only to a catalog that is valid on its own.
+	if err := ValidateCodexClientModelsJSON(data); err != nil {
+		return false, fmt.Errorf("%s: %w", source, err)
+	}
+	data = addForkCodexClientModels(data)
 	responsesLiteMap, thinkingLevelsMap, err := parseAndValidateCodexClientModelsJSON(data)
 	if err != nil {
 		return false, fmt.Errorf("%s: %w", source, err)
