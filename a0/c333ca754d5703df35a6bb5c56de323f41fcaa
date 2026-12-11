@@ -1,0 +1,32 @@
+internal/registry/catalog_sources.go
+  s_973943f6b4b7d4::t_fbf55c6bc28d46 390
+internal/registry/models/fork_models.json
+  s_973943f6b4b7d4::t_467e952e800ce6 1-116
+internal/registry/models/fork_codex_client_models.json
+  s_973943f6b4b7d4::t_467e952e800ce6 1-190
+internal/registry/codex_client_models.go
+  s_973943f6b4b7d4::t_c0c7a4fb438e25 92
+  s_973943f6b4b7d4::t_5baa77160ec44e 88-91
+internal/registry/fork_models.go
+  s_973943f6b4b7d4::t_703058d776f7e2 1-117
+internal/registry/fork_models_test.go
+  s_973943f6b4b7d4::t_8e8e21ac3f287c 1-144
+internal/registry/model_updater.go
+  s_973943f6b4b7d4::t_4417d12b0f1dd9 202
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "a0c333ca754d5703df35a6bb5c56de323f41fcaa",
+  "prompts": {},
+  "sessions": {
+    "s_973943f6b4b7d4": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "e1b77fbe-a4eb-41ec-be29-9befd8d7212a",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Paul Cruz <paul@usepylon.com>"
+    }
+  }
+}
